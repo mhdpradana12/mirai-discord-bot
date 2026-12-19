@@ -1,0 +1,14 @@
+# Rahasia
+.env
+
+# Data yang dibuat saat bot jalan
+mirai_memory.db
+mirai_memory.db-wal
+mirai_memory.db-shm
+mirai_debug.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
